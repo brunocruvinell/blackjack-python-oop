@@ -1,0 +1,11 @@
+# Arquivos do Python
+__pycache__/
+*.pyc
+
+# Arquivos do Editor (PyCharm e VS Code)
+.idea/
+.vscode/
+
+# Ambientes virtuais (se você usar)
+venv/
+.env
